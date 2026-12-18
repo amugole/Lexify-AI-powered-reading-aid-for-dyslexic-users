@@ -57,10 +57,10 @@ The project is structured into a modular architecture to decouple the web server
 **1. Clone the repository or extract the project folder, then run the following commands:**
 ```bash
 # Enter the main project directory
-cd Lexify
+cd Lexify-AI-powered-reading-aid-for-dyslexic-users-main
 
 # Install all required Python dependencies
-pip install -r requirements.txt
+pip install -r requirement.txt
 
 # Download the required linguistic datasets
 python -m spacy download en_core_web_sm
